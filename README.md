@@ -8,12 +8,31 @@
 <details>
   <summary><b>links</b></summary>
   <br>
-  <a href="https://ziinede.straw.page/">unfinished strawp</a>
+  <a href="https://ziinede.straw.page/">strawpage</a>
   <br><br>
   <a href="https://ziinede.atabook.org/">atabook</a>
 </details>
 
 </div>
+
+
+
+
+<div align="center">
+
+<details>
+  <summary><b>strawpages</b></summary>
+  <br>
+  <a href="https://johnreprievee.straw.page">john reprieve page</a>
+  <br><br>
+  <a href="https://kookooclock.straw.page">kookoo page</a>
+  <br><br>
+  <a
+href="https://sinfulmime.straw.page">mime page</a>
+</details>
+
+</div>
+
 
 
 
